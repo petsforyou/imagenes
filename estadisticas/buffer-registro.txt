@@ -146,3 +146,7 @@
 2026-11-29 | x | perro lame patas nov-g21 (reel) 19:00 (buffer 6b0aef5ec6d7f1e72251aeed)
 2026-11-29 | x | app Rutas con tu peludo (reel) 21:00 (buffer 6b0aef5fc6d7f1e72251af2e)
 2026-11-29 | x+threads | HILO 21 perros Villavicencio (Noticias RCN) 12:00 (buffer 6b0bde4a16ff01c0e50b9fff / 6b0bde4b247644ad4c3d74c9)
+2026-11-29 | x+threads | HILO cotton perro 14 años Valle Colino adopción 20:15 (buffer 6b0c40daccd8867028057988 / 6b0c40daf3fb62025641153d)
+2026-11-30 | x | curiosidad-68 perros pequeños frío (reel) 09:30 (buffer 6b0c40db3e3c740122bff69d)
+2026-11-30 | x | nov-g28 perro rescatado baño (reel) 19:00 (buffer 6b0c40dcf3fb6202564115b3)
+2026-11-30 | x | capa navideña árbol (reel producto) 20:30 (buffer 6b0c40ddf3fb6202564115fe)
