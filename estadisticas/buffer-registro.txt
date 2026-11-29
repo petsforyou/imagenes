@@ -145,3 +145,4 @@
 2026-11-29 | x | hamster cama nov-c06 (reel) 09:30 (buffer 6b0aef5e8e7dd71de79bd07b)
 2026-11-29 | x | perro lame patas nov-g21 (reel) 19:00 (buffer 6b0aef5ec6d7f1e72251aeed)
 2026-11-29 | x | app Rutas con tu peludo (reel) 21:00 (buffer 6b0aef5fc6d7f1e72251af2e)
+2026-11-29 | x+threads | HILO 21 perros Villavicencio (Noticias RCN) 12:00 (buffer 6b0bde4a16ff01c0e50b9fff / 6b0bde4b247644ad4c3d74c9)
