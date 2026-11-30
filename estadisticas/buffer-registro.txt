@@ -150,3 +150,4 @@
 2026-11-30 | x | curiosidad-68 perros pequeños frío (reel) 09:30 (buffer 6b0c40db3e3c740122bff69d)
 2026-11-30 | x | nov-g28 perro rescatado baño (reel) 19:00 (buffer 6b0c40dcf3fb6202564115b3)
 2026-11-30 | x | capa navideña árbol (reel producto) 20:30 (buffer 6b0c40ddf3fb6202564115fe)
+2026-11-30 | x+threads | HILO 1 noticia Usme perro terraza (Bogota) 12:00 (buffer 6b0d2fcc5f81e331a98cd407 / 6b0d2fcde88bd9210b3394ec)
