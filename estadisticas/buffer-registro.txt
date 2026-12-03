@@ -164,3 +164,5 @@
 2026-12-03 | x | dic-g03 hamster bebedero (reel) 19:00 (buffer 6b0fd2ee137ce17cbbbfdc9b)
 2026-12-03 | x | muneco de nieve pd1-muneco (reel producto) 20:30 (buffer 6b0fd2eff9cba2d54a8a5d80)
 2026-12-02 | x+threads | HILO 1 Teddy maltipoo alcantarilla San Diego (KGTV/KCTV5) 12:00 (buffer 6b0fd2ef137ce17cbbbfdcec / 6b0fd2f01d00db06e025c03a)
+2026-12-03 | x+threads | HILO 2 oso Duli y Atsu liberados Assam (IFAW) 21:30 (buffer 6b1186df0486f6e4530213c2 / 6b1186df0486f6e453021429)
+2026-12-04 | x | collar ancho galgos (reel producto) 21:00 (buffer 6b1186e10e91d24230d89fd0)
