@@ -172,3 +172,4 @@
 2026-12-05 | x | dic-g12 hamster jaula (reel) 09:30 (buffer 6b1275cb8bc82fb2c6190948)
 2026-12-05 | x | dic-g46 viajar en coche (reel) 19:00 (buffer 6b1275cb57351355013da00f)
 2026-12-05 | x | marcas españolas (reel producto) 21:00 (buffer 6b1275ccd6295805229d813d)
+2026-12-04 | x+threads | HILO 2 Zoli pointer Devil's Elbow recuperado 10 horas Texas (KY3) 20:15 (buffer 6b12d82627b613328e9d6c89 / 6b12d82622b30324791fb417)
