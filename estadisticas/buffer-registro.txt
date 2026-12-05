@@ -123,7 +123,7 @@
 2026-11-23 | x | en esta tienda cabemos todos (metricool 434372907) 21:00 (buffer 6b03f5be4d584ce26830c048)
 2026-11-24 | x | pecera redonda nov-c26 (metricool 418918256) 09:35 (buffer 6b0546bb060d9b64825b1119)
 2026-11-24 | x | perro llueve nov-g60 (metricool 418918258) 19:00 (buffer 6b0546bb060d9b64825b114d)
-2026-11-24 | x+threads | HILO cachorro barrotes Albacete 12:00 (buffer 6b0546bcb34a1444db985f5e / 6b0546bdca4899309e6da1c8)
+2026-11-24 | x+threads | HILO cacorro barrotes Albacete 12:00 (buffer 6b0546bcb34a1444db985f5e / 6b0546bdca4899309e6da1c8)
 2026-11-24 | x+threads | HILO lobos marinos isla San Jorge (Escapada H) 20:30 (buffer 6b05a99915f4fbd32104171a / 6b05a99ae86dabb983d83657)
 2026-11-25 | x+threads | HILO Mexico ley general bienestar animal 12:00 (buffer 6b06984fb6204bca46dbef80 / 6b06985eb6204bca46dbf777)
 2026-11-25 | x | nov-c30 mascota pequeña (reel) 12:45 (buffer 6b06b776c1558f73af7700fe)
@@ -178,3 +178,4 @@
 2026-12-06 | x | jersey navideno prod2-punto (reel producto) 19:00 (buffer 6b13c762791eaf0af26550ba)
 2026-12-06 | x | adoptado o elegido (reel) 21:00 (buffer 6b13c764553e4aa09cffdf02)
 2026-12-05 | x+threads | HILO 1 Rocky 43 dias perdido Colorado (The Independent) 12:00 (buffer 6b13c763440ea31429742a04 / 6b13c764553e4aa09cffdf2a)
+2026-12-05 | x+threads | HILO 2 Barkley 24 dias desaparecido Ohio (WHIO-TV) X 20:10 / Threads 20:30 (buffer 6b142994ad82c0e45029aeae / 6b142995a0f36ef161eb5545)
