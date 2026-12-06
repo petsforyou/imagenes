@@ -180,3 +180,4 @@
 2026-12-05 | x+threads | HILO 1 Rocky 43 dias perdido Colorado (The Independent) 12:00 (buffer 6b13c763440ea31429742a04 / 6b13c764553e4aa09cffdf2a)
 2026-12-05 | x+threads | HILO 2 Barkley 24 dias desaparecido Ohio (WHIO-TV) X 20:10 / Threads 20:30 (buffer 6b142994ad82c0e45029aeae / 6b142995a0f36ef161eb5545)
 2026-12-06 | x+threads | HILO 1 Loki 119 dias perdido Minneapolis (CBS Minnesota/WCCO) 12:00 (buffer 6b1518afb4760ec00e5c0610 / 6b1518af917a597feb9f80c4)
+2026-12-06 | x+threads | HILO 2 Katia perra 7 años adopcion Protectora Requena 20:00 (buffer 6b157b160d042fd288c3c492 / 6b157b174ccbba690ccc1b52)
