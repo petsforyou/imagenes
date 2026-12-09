@@ -203,3 +203,4 @@
 2026-12-09 | x | Bear Jenks perro Halloween (reel historias) 23:00 (buffer 6b190d7fb43ca8bee3a6d548)
 2026-12-10 | x | cascabel gato dic-g31 (reel) 09:30 (buffer 6b190d80a36ac38d49b57ad6)
 2026-12-10 | x | Filou gato Olonzac (reel rescate) 11:30 (buffer 6b190d81329a6542f16f2f9e)
+2026-12-09 | x | HILO 2 Bear perro Jenks Oklahoma Halloween (KJRH Tulsa) 20:00 (buffer 6b196f914ea74a83e00171d7)
