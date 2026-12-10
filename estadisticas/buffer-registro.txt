@@ -14,7 +14,7 @@
 2026-11-09 | x+threads | nov-g29
 2026-11-09 | x+threads | balto (metricool 419785809)
 2026-11-08 | x+threads | HILO navegante 86 años 12:00
-2026-11-08 | x+threads | HILO Lorca y Buñuel (adopción ASPAP) 20:30
+2026-11-08 | x+threads | HILO Lorca y Buñel (adopción ASPAP) 20:30
 2026-11-10 | x+threads | nov-g43 (metricool 418916897)
 2026-11-10 | x+threads | bunol-110-perros (metricool 421061988)
 2026-11-10 | x+threads | nov-g51 (metricool 418916896)
@@ -204,3 +204,10 @@
 2026-12-10 | x | cascabel gato dic-g31 (reel) 09:30 (buffer 6b190d80a36ac38d49b57ad6)
 2026-12-10 | x | Filou gato Olonzac (reel rescate) 11:30 (buffer 6b190d81329a6542f16f2f9e)
 2026-12-09 | x | HILO 2 Bear perro Jenks Oklahoma Halloween (KJRH Tulsa) 20:00 (buffer 6b196f914ea74a83e00171d7)
+2026-12-10 | x | buho Pekin IFAW (reel mundo animal) 14:00 (buffer 6b1a5ec2daef79825d88d9fb)
+2026-12-10 | x | debate gato salida (reel) 16:30 (buffer 6b1a5ec4daef79825d88d9fc)
+2026-12-10 | x | proyector luz perros (reel producto) 17:45 (buffer 6b1a5ec4563a660e27a7ae52)
+2026-12-10 | x | terrario dic-g52 (reel) 19:00 (buffer 6b1a5ec5daef79825d88d9fd)
+2026-12-10 | x | collar reflectante grabado (reel producto) 21:00 (buffer 6b1a5ec5eaf8fcd7acb23778)
+2026-12-10 | x | zorrillos Ramona (reel mundo animal) 23:00 (buffer 6b1a5ec6563a660e27a7ae54)
+2026-12-10 | x | HILO 1 Filou gato Olonzac microchip 12:15 (buffer 6b1a5ec6563a660e27a7ae55)
