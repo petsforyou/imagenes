@@ -216,3 +216,8 @@
 2026-12-11 | x | montaña perro botiquín dic-g47 (reel) 19:00 (buffer 6b1bb049f8a960ad80f7b738)
 2026-12-11 | x | alfombrilla olfativa (reel producto) 21:00 (buffer 6b1bb04ad26164b7b9f53e99)
 2026-12-11 | x | Laura Quebec microchip (reel historias) 23:00 (buffer 6b1bb04a60700427dece4f21)
+2026-12-11 | x | puromenu (reel anuncio) 20:00 (buffer 6b1c12ba9c37ae59d608b0fc)
+2026-12-11 | x | HILO 2 Laura Quebec microchip SPCA Roussillon (CTV News Montreal) 20:30 (buffer 6b1c12ba13cdc940ebc19125)
+2026-12-12 | x | dc2-m06 gato aire libre (reel) 09:30 (buffer 6b1c12bc5bf857259f130551)
+2026-12-12 | x | Bambi Toledo microchip (reel rescate) 11:30 (buffer 6b1c12bc5bf857259f130552)
+2026-12-12 | x | buho Lancaster parachoques (reel mundo animal) 14:00 (buffer 6b1c12bd9c37ae59d608b100)
