@@ -228,3 +228,8 @@
 2026-12-12 | x | cobaya temperatura dc2-c10 (reel) 19:00 (buffer 6b1d01d7bc9ba00e3254b51f)
 2026-12-12 | x | puromenu 5 razones 12-12 (reel anuncio) 20:00 (buffer 6b1d01d8669944ad5fc04723)
 2026-12-12 | x | app Petsforyou todo (reel) 21:00 (buffer 6b1d01d8e4127730e14c3727)
+2026-12-12 | x | camas invierno (reel anuncio) 22:00 (buffer 6b1d64286424bceeb22381c8)
+2026-12-12 | x | osos Monrovia (reel historias) 23:00 (buffer 6b1d6429669944ad5fdeed8e)
+2026-12-12 | x | HILO 2 osos Monrovia KPBS LAist 23:45 (buffer 6b1d642beb81417f37172a96)
+2026-12-13 | x | dc2-m10 perro mayor rutas (reel) 09:30 (buffer 6b1d642aeb81417f37172a7d)
+2026-12-13 | x | Cipi Filadelfia microchip (reel rescate) 11:30 (buffer 6b1d642aeb81417f37172a94)
