@@ -241,3 +241,6 @@
 2026-12-13 | x | dc2-m12 coche arnes (reel) 19:00 (buffer 6b1e5354cc218f1d97916331)
 2026-12-13 | x | puromenu gatos 13-12 (reel anuncio) 20:00 (buffer 6b1e5355bee0e9daaeca2088)
 2026-12-13 | x | collar grabado relax premium (reel producto) 21:00 (buffer 6b1e53552efac0defc049b76)
+2026-12-13 | x | sudadera gato modelos (reel anuncio) 22:00 (buffer 6b1eb59b2efac0defc2425ce)
+2026-12-13 | x | Boki adopcion Protectora Barcelona (reel adopcion) 23:00 (buffer 6b1eb59cbee0e9daaeea55b8)
+2026-12-13 | x | HILO 2 Boki adopcion Protectora Barcelona (ficha protectora) 23:45 (buffer 6b1eb59c2efac0defc2429c4)
