@@ -1,0 +1,7 @@
+2026-12-16 | x | tigre Assam (reel mundo animal) 14:00 (buffer 6b2247c3753677121ad61a3f)
+2026-12-16 | x | regalos mascotas pequenas (reel anuncio) 15:15 (buffer 6b2247c324731906dc7283fb)
+2026-12-16 | x | perro senalar (reel curiosidad) 16:30 (buffer 6b2247c449b9282569133a52)
+2026-12-16 | x | dc2-m11 bosque (reel) 19:00 (buffer 6b2247c449b9282569133a53)
+2026-12-16 | x | collar bandera grabado (reel producto) 21:00 (buffer 6b2247c5552a60f6c3cf4142)
+2026-12-16 | x | secador (reel anuncio) 22:00 (buffer 6b2247c6c59c0f0fa90e46e9)
+2026-12-16 | x | HILO 1 tigre Assam IFAW 13:15 (buffer 6b2247c224731906dc7283f6)
