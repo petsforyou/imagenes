@@ -260,3 +260,6 @@
 2026-12-17 | x | proyector luz (reel anuncio) 22:00 (buffer 6b23993f7a2057807fd9b884)
 2026-12-17 | x | delfines Cape Cod IFAW (reel mundo animal) 23:00 (buffer 6b239940c363a28e9465c03b)
 2026-12-17 | x | HILO 1 delfines Cape Cod IFAW 12:15 (buffer 6b2399403e7e970c14275095)
+2026-12-17 | x | HILO 2 Opie corgi microchip El Imparcial 20:30 (buffer 6b23fbb843faec031b78663d)
+2026-12-18 | x | Chong Indiana microchip (reel rescate) 11:30 (buffer 6b23fbba3cc45767922a021e)
+2026-12-18 | x | leones Kamo IFAW (reel mundo animal) 14:00 (buffer 6b23fbba4185d867b428bfa6)
